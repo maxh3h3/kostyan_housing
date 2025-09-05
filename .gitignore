@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Training logs (optional - comment out if you want to keep all logs)
+# training_logs/
+
+# Debug files (prevent accidental addition)
+debug_*.py
+test_*.py
+*_debug.py
+*_test.py
+
+# Temporary model files
+*.pkl.tmp
+*.zip.tmp

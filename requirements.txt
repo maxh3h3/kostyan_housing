@@ -1,0 +1,25 @@
+# Multi-Agent RL Housing Market Simulation - Dependencies
+
+# Core ML/RL Libraries
+numpy>=1.24.0
+torch>=2.0.0
+stable-baselines3>=2.0.0
+gymnasium>=0.29.0
+pettingzoo>=1.24.0
+
+# Visualization and Analysis
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# Training Infrastructure
+tensorboard>=2.13.0
+tqdm>=4.65.0
+rich>=13.0.0
+
+# Environment Management
+cloudpickle>=2.2.0
+
+# Optional: For advanced features
+# scipy>=1.11.0  # Statistical analysis
+# seaborn>=0.12.0  # Enhanced visualizations
+# jupyter>=1.0.0  # Interactive development
